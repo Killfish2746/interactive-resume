@@ -135,7 +135,7 @@ export const certificates = [
 
 /** راه‌های ارتباط */
 export const contact = {
-  email: "amirshamakhi79@gmail.com", // ← ایمیل
+  email: "amirshamakhi79@gmail.com",
   phone: "09195089026", // ← شماره تماس (فرمت بین‌المللی: tel:+98…)
   telegram: "SH_engineering", // ← آیدی تلگرام بدون @، مثلاً: amirshamakhi
   github: "killfish2746", // ← نام کاربری گیت‌هاب، مثلاً: amirshamakhi
