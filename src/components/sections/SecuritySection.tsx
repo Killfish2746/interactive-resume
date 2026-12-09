@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useRef, useState } from "react";
 import { ShieldCheck, Bug, Radar, Code2 } from "lucide-react";
 import CodeWindow from "@/components/CodeWindow";
 import SkillBar from "@/components/SkillBar";
